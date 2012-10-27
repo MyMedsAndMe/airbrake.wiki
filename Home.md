@@ -20,3 +20,9 @@ Here's the complete list of all guides:
 * [Using proxies when sending data to Airbrake app](https://github.com/airbrake/airbrake/wiki/Using-proxies-for-sending-data-to-Airbrake-application)
 * [Logging with Airbrake](https://github.com/airbrake/airbrake/wiki/Logging-with-Airbrake)
 * [Running tests with Airbrake](https://github.com/airbrake/airbrake/wiki/Running-tests-with-Airbrake)
+
+## Still have questions?
+
+Please contact [Airbrake support](http://help.airbrake.io/) or open up a [new issue](https://github.com/airbrake/airbrake/issues/new) here on Github!
+
+![Airbrake logo](https://secure.gravatar.com/avatar/9b706b7832bea4e387a9956531c12a7f)
