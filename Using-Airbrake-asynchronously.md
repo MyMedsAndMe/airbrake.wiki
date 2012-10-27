@@ -3,7 +3,7 @@ Airbrake server. This introduces a considerable latency in the response.
 
 Asynchronous notification sending deals with this problem. Airbrake uses 
 [girl_friday](https://github.com/mperham/girl_friday) to achieve this
-. (kudos to @mperham)
+. (kudos to **@mperham**)
 
 It's disabled by default and you can enable it in your Airbrake
 configuration.
