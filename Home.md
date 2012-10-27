@@ -1,1 +1,22 @@
-Welcome to the airbrake wiki!
+This wiki contains additional information about how to customize *Airbrake* gem to fit your needs. Here you'll find many *how-to* guides on how to use this gem in various scenarios.
+
+## How-to's
+
+Here's the complete list of all guides:
+
+* [Upgrading from earlier versions](https://github.com/airbrake/airbrake/wiki/Upgrading-from-earlier-versions)
+* [Using Airbrake in Rack apps](https://github.com/airbrake/airbrake/wiki/Using-Airbrake-in-Rack-apps)
+* [Using Airbrake in Sinatra apps](https://github.com/airbrake/airbrake/wiki/Using-Airbrake-in-Sinatra-apps)
+* [Using Airbrake in Javascript](https://github.com/airbrake/airbrake/wiki/Javascript-support)
+* [Using Airbrake with Rake tasks](https://github.com/airbrake/airbrake/wiki/Using-Airbrake-with-Rake)
+* [Using Airbrake with non-Rails apps using Bundler](https://github.com/airbrake/airbrake/wiki/Using-Airbrake-in-non-Rails-apps-using-Bundler)
+* [Using Airbrake with plain Ruby](https://github.com/airbrake/airbrake/wiki/Using-Airbrake-with-plain-Ruby)
+* [Sending notices manually from controllers](https://github.com/airbrake/airbrake/wiki/Sending-notices-to-Airbrake-manually-from-controllers)
+* [Using Airbrake asynchronously](https://github.com/airbrake/airbrake/wiki/Using-Airbrake-asynchronously)
+* [Informing the user when errors occur](https://github.com/airbrake/airbrake/wiki/Informing-the-user-when-errors-occur)
+* [Sending current user information](https://github.com/airbrake/airbrake/wiki/Sending-current-user-information)
+* [Filtering data before it's sent to Airbrake app](https://github.com/airbrake/airbrake/wiki/Filtering-data-before-it's-sent-to-Airbrake)
+* [Tracking deployments with Airbrake](https://github.com/airbrake/airbrake/wiki/Tracking-deployments-with-Airbrake)
+* [Using proxies when sending data to Airbrake app](https://github.com/airbrake/airbrake/wiki/Using-proxies-for-sending-data-to-Airbrake-application)
+* [Logging with Airbrake](https://github.com/airbrake/airbrake/wiki/Logging-with-Airbrake)
+* [Running tests with Airbrake](https://github.com/airbrake/airbrake/wiki/Running-tests-with-Airbrake)
