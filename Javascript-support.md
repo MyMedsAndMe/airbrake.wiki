@@ -28,6 +28,7 @@ Airbrake.configure do |config|
 end
 ```
 To test the Javascript notifier in development environment, overwrite (temporarily) the development_environments option:
+
 ```ruby
 Airbrake.configure do |config|
   # ...
