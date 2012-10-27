@@ -4,13 +4,12 @@ It intercepts the exception middleware calls, sends notifications and continues 
 
 If you want to log arbitrary things which you've rescued yourself from a
 controller, you can do something like this:
-
-    ...
+```ruby
     rescue => ex
       notify_airbrake(ex)
       flash[:failure] = 'Encryptions could not be rerouted, try again.'
     end
-    ...
+```
 
 The `#notify_airbrake` call will send the notice over to Airbrake for later
 analysis. While in your controllers you use the `notify_airbrake` method, anywhere
