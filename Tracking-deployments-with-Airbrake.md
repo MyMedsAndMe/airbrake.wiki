@@ -14,3 +14,8 @@ If you don't use Capistrano, then you can use the following rake task from your
 deployment process to notify Airbrake:
 
     $ rake airbrake:deploy TO=#{rails_env} REVISION=#{current_revision} REPO=#{repository} USER=#{local_user}
+
+You can also use [Airbrake executable](https://github.com/airbrake/airbrake/wiki/Airbrake-executable) to notify your Airbrake app of the deployment:
+```bash
+$ airbrake deploy -k YOUR_API_KEY
+```
