@@ -1,4 +1,4 @@
-This wiki contains additional information about how to customize *Airbrake* gem to fit your needs. Here you'll find many *how-to* guides on how to use this gem in various scenarios.
+This wiki contains additional information about how to customize **Airbrake** gem to fit your needs. Here you'll find many *how-to* guides on how to use this gem in various scenarios.
 
 ## How-to's
 
