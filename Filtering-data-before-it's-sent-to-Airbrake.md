@@ -25,7 +25,7 @@ Airbrake.configure do |config|
 end
 ```
 To ignore *only* certain errors (and override the defaults), use the #ignore_only attribute.
-``ruby
+```ruby
 Airbrake.configure do |config|
   config.api_key      = '1234567890abcdef'
   config.ignore_only  = ["ActiveRecord::IgnoreThisError"] # or [] to ignore no exceptions.
