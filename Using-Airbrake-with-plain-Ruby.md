@@ -2,6 +2,10 @@ You can also pass a hash to `Airbrake.notify` method and store whatever you want
 not just an exception. And you can also use it anywhere, not just in
 controllers:
 ```ruby
+Airbrake.configure do |config|
+  config.api_key = '1234deadbeef...'
+end
+
 begin
   params = {
      # params that you pass to a method that can throw an exception
@@ -9,9 +13,9 @@ begin
   my_unpredicable_method(params)
 rescue => e
   Airbrake.notify_or_ignore(
-   :error_class   => "Special Error",
-   :error_message => "Special Error: #{e.message}",
-   :parameters    => params
+   e,
+   :parameters    => params,
+   :cgi_data      => ENV
   )
 end
 ```
@@ -38,8 +42,7 @@ You can override any of those parameters.
 ### Sending shell environment variables
 
 One common request we see is to send shell environment variables along with
-manual exception notification.  We recommend sending them along with CGI data
-or Rack environment (:cgi_data or :rack_env keys, respectively.)
+manual exception notification.  We recommend sending them along with CGI data (:cgi_data).
 
 See Airbrake::Notice#initialize in `lib/airbrake/notice.rb` for
 more details.
