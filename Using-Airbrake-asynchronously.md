@@ -1,12 +1,12 @@
-When your user experiences error using your application, it gets sent to
+When your user experiences an error using your application, it gets sent to the
 Airbrake server. This introduces a considerable latency in the response. 
 
 Asynchronous notification sending deals with this problem. Airbrake uses 
-[girl_friday](https://github.com/mperham/girl_friday) to achieve this
-. (kudos to **@mperham**)
+[girl_friday](https://github.com/mperham/girl_friday) to achieve this. (kudos to **@mperham**)
 
 It's disabled by default and you can enable it in your Airbrake
 configuration.
+
 ```ruby
 Airbrake.configure do |config|
   # ...
@@ -17,12 +17,14 @@ end
 *Ruby 1.9+. It does not support Ruby 1.8 because of its poor threading*
 *support.*
 
-For implementing custom asynchronous notice delivery, send a block to `config.async`. It
-receives `notice` param. Pass it to `Airbrake.sender.send_to_airbrake` method
-to do actual delivery. In this way it's possible to move Airbrake notification
-even in background worker(e.g. Resque or Sidekiq).
+To implement custom asynchronous notice delivery, send a block to `config.async`. It
+receives a `notice` parameter. Pass it to the `Airbrake.sender.send_to_airbrake` method
+to do the actual delivery. This way it's possible to move Airbrake notification
+to a background worker (e.g. Resque or Sidekiq).
+
 ```ruby
-# Thread-based asynchronous send
+# Use thread
+
 Airbrake.configure do |config|
   # ...
   config.async do |notice|
@@ -30,11 +32,36 @@ Airbrake.configure do |config|
   end
 end
 
-# Resque-like configuration
+# Use Resque
+
 Airbrake.configure do |config|
   # ...
   config.async do |notice|
     Resque.enqueue(AirbrakeDeliveryWorker, notice)
   end
 end
+
+class AirbrakeDeliveryWorker
+  def self.perform(notice)
+    Airbrake.sender.send_to_airbrake notice
+  end
+end
+
+# Use Sidekiq
+
+Airbrake.configure do |config|
+  # ...
+  config.async do |notice|
+    AirbrakeDeliveryWorker.perform_async(notice)
+  end
+end
+
+class AirbrakeDeliveryWorker
+  include Sidekiq::Worker
+
+  def perform(notice)
+    Airbrake.sender.send_to_airbrake notice
+  end
+end
+
 ```
