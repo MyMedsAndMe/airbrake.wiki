@@ -4,6 +4,8 @@ Airbrake server. This introduces a considerable latency in the response.
 Asynchronous notification sending deals with this problem. Airbrake uses 
 [girl_friday](https://github.com/mperham/girl_friday) to achieve this. (kudos to **@mperham**)
 
+**Make sure you have girl_friday installed if you want to use the default async behavior.**
+
 It's disabled by default and you can enable it in your Airbrake
 configuration.
 
