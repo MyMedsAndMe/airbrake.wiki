@@ -66,4 +66,13 @@ class AirbrakeDeliveryWorker
   end
 end
 
+# Use Delayed::Job
+
+Airbrake.configure do |config|
+  # ...
+  config.async do |notice|
+    Airbrake.sender.send_to_airbrake(notice).delay
+  end
+end
+
 ```
