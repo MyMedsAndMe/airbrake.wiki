@@ -3,7 +3,7 @@ This wiki contains additional information about how to customize **Airbrake** ge
 ## How-to's
 
 Here's the complete list of all guides:
-
+* [Customizing airbrake.rb](https://github.com/airbrake/airbrake/wiki/Customizing-your-airbrake.rb)
 * [Upgrading from earlier versions](https://github.com/airbrake/airbrake/wiki/Upgrading-from-earlier-versions)
 * [Using Airbrake in Rack apps](https://github.com/airbrake/airbrake/wiki/Using-Airbrake-in-Rack-apps)
 * [Using Airbrake in Sinatra apps](https://github.com/airbrake/airbrake/wiki/Using-Airbrake-in-Sinatra-apps)
