@@ -10,6 +10,7 @@ Here's the complete list of all guides:
 * [Using Airbrake in Javascript](https://github.com/airbrake/airbrake/wiki/Javascript-support)
 * [Using Airbrake with Rake tasks](https://github.com/airbrake/airbrake/wiki/Using-Airbrake-with-Rake)
 * [Using Airbrake with non-Rails apps using Bundler](https://github.com/airbrake/airbrake/wiki/Using-Airbrake-in-non-Rails-apps-using-Bundler)
+* [Accessing Rake tasks outside a Rails app](https://github.com/airbrake/airbrake/wiki/Accessing-Rake-tasks-outside-a-Rails-app)
 * [Using Airbrake with plain Ruby](https://github.com/airbrake/airbrake/wiki/Using-Airbrake-with-plain-Ruby)
 * [Sending notices manually from controllers](https://github.com/airbrake/airbrake/wiki/Sending-notices-to-Airbrake-manually-from-controllers)
 * [Using Airbrake asynchronously](https://github.com/airbrake/airbrake/wiki/Using-Airbrake-asynchronously)
