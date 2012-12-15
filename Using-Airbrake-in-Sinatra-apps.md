@@ -1,4 +1,4 @@
-Using airbrake in a Sinatra app is just like a Rack app:
+Use this to include Airbrake in a Sinatra app:
 ```ruby
 require 'sinatra'
 require 'airbrake'
