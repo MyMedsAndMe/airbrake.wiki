@@ -7,7 +7,7 @@ Airbrake.configure do |config|
   config.api_key = 'my api key'
 end
 
-use Airbrake::Rack
+use Airbrake::Sinatra
 
 get '/' do
   raise "Sinatra has left the building"
