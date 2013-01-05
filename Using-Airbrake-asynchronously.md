@@ -71,7 +71,7 @@ end
 Airbrake.configure do |config|
   # ...
   config.async do |notice|
-    Airbrake.sender.send_to_airbrake(notice).delay
+    Airbrake.sender.delay.send_to_airbrake(notice)
   end
 end
 
