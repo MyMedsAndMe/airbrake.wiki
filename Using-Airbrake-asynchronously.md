@@ -54,7 +54,7 @@ end
 Airbrake.configure do |config|
   # ...
   config.async do |notice|
-    AirbrakeDeliveryWorker.perform_async(notice)
+    AirbrakeDeliveryWorker.perform_async(notice.to_xml)
   end
 end
 
