@@ -39,7 +39,7 @@ end
 Airbrake.configure do |config|
   # ...
   config.async do |notice|
-    Resque.enqueue(AirbrakeDeliveryWorker, notice)
+    Resque.enqueue(AirbrakeDeliveryWorker, notice.to_xml)
   end
 end
 
