@@ -22,6 +22,7 @@ ActiveRecord::RecordNotFound
 ActionController::RoutingError
 ActionController::InvalidAuthenticityToken
 ActionController::UnknownAction
+ActionController::UnknownHttpMethod
 CGI::Session::CookieStore::TamperedWithCookie
 ```
 <br/>
