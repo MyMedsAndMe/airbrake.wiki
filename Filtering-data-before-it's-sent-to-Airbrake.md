@@ -12,6 +12,7 @@ ActionController::RoutingError
 ActionController::InvalidAuthenticityToken
 CGI::Session::CookieStore::TamperedWithCookie
 ActionController::UnknownAction
+ActionController::UnknownHttpMethod
 AbstractController::ActionNotFound
 Mongoid::Errors::DocumentNotFound
 ```
