@@ -16,6 +16,20 @@ The `#notify_airbrake` call will send the notice over to Airbrake for later
 analysis. While in your controllers you use the `notify_airbrake` method, anywhere
 else in your code, use `Airbrake.notify`.
 
-To perform custom error processing after Airbrake has been notified, define the
-instance method `#rescue_action_in_public_without_airbrake(exception)` in your
-controller.
+To perform custom error processing after Airbrake has been notified, check for `env["airbrake.error_id"]` inside your Rack middleware. 
+
+```ruby
+class AfterAirbrakeMiddleware
+   def initialize(app)
+     @app = app
+   end
+
+   def call(env)
+     status, headers, body = @app.call(env)
+     if env["airbrake.error_id"]
+       body << "This error has been reported to Airbrake."
+     end
+     [status, headers, body]
+   end
+end
+``` 
