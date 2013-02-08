@@ -17,6 +17,14 @@ AbstractController::ActionNotFound
 Mongoid::Errors::DocumentNotFound
 ```
 
+To remove one of these from the ignore list:
+```ruby
+Airbrake.configure do |config|
+  config.api_key      = '1234567890abcdef'
+  config.ignore.delete("ActiveRecord::RecordNotFound")
+end
+```
+
 To ignore errors in addition to those, specify their names in your Airbrake
 configuration block.
 ```ruby
