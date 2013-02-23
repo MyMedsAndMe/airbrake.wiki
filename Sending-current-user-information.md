@@ -13,17 +13,18 @@ helper_method :current_duck
 Voila! You'll get information about a duck that experienced a crash of
 your app.
 
-By default Airbrake collects the following attributes:
-* id
+By default Airbrake collects just ID-s but you can collect other attributes:
 * name
 * username
 * email
 
 You can also customize attributes that will be collected
+
+For example, with this configuration you will collect id and name of user that experienced the error:
 ```ruby
 Airbrake.configure do |config|
   # ...
   # collect only user ids
-  config.user_attributes = [:id] # ["id"] also works
+  config.user_attributes = [:id, :name] # ["id"] also works
 end
 ```
