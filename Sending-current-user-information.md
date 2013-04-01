@@ -7,7 +7,7 @@ authenticated user, where `current_user` takes precendence.
 If you use different naming, please add the following lines to your
 controller:
 ```ruby
-alias_method :current_duck, :current_user
+alias_method :current_user, :current_duck
 helper_method :current_duck
 ```
 Voila! You'll get information about a duck that experienced a crash of
