@@ -9,3 +9,6 @@ module Airbrake
   end
 end
 ```
+
+There is config attribute: `development_environments` which defaults to `test, development, cucumber`.
+Info above is probably not relevant anymore.
