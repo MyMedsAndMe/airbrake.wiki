@@ -21,7 +21,6 @@ Here's the complete list of all guides:
 * [Using proxies when sending data to Airbrake app](https://github.com/airbrake/airbrake/wiki/Using-proxies-for-sending-data-to-Airbrake-application)
 * [Logging with Airbrake](https://github.com/airbrake/airbrake/wiki/Logging-with-Airbrake)
 * [Running tests with Airbrake](https://github.com/airbrake/airbrake/wiki/Running-tests-with-Airbrake)
-* [Using our new JSON API](https://github.com/airbrake/airbrake/wiki/Using-our-new-JSON-API)
 
 ## Still have questions?
 
