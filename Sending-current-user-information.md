@@ -18,7 +18,7 @@ By default Airbrake collects just ID-s but you can collect other attributes:
 * username
 * email
 
-You can also customize attributes that will be collected
+Note that you can customize user attributes that you want to collect, but only the ones listed above are allowed.
 
 For example, with this configuration you will collect id and name of user that experienced the error:
 ```ruby
