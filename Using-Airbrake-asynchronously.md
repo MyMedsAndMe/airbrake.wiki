@@ -44,6 +44,8 @@ Airbrake.configure do |config|
 end
 
 class AirbrakeDeliveryWorker
+  @queue = :airbrake
+
   def self.perform(notice)
     Airbrake.sender.send_to_airbrake notice
   end
