@@ -3,11 +3,13 @@ Use this to include Airbrake in a Sinatra app:
 require 'sinatra'
 require 'airbrake'
 
-Airbrake.configure do |config|
-  config.api_key = 'my api key'
+configure :production do
+  Airbrake.configure do |config|
+    config.api_key = "API-KEY"
+  end
+  use Airbrake::Rack
+  enable :raise_errors
 end
-
-use Airbrake::Sinatra
 
 get '/' do
   raise "Sinatra has left the building"
