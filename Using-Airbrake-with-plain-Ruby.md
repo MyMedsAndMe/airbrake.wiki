@@ -1,4 +1,4 @@
-You can also pass a hash to `Airbrake.notify` method and store whatever you want,
+You can also pass a hash to `Airbrake.notify_or_ignore` method and store whatever you want,
 not just an exception. And you can also use it anywhere, not just in
 controllers:
 ```ruby
