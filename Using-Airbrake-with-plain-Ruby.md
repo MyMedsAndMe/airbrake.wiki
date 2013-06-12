@@ -20,7 +20,7 @@ rescue => e
 end
 ```
 While in your controllers you use the `notify_airbrake` method, anywhere else in
-your code, use `Airbrake.notify`. Airbrake will get all the information
+your code, use `Airbrake.notify_or_ignore`. Airbrake will get all the information
 about the error itself. As for a hash, these are the keys you should pass:
 
 * `:error_class` - Use this to group similar errors together. When Airbrake catches an exception it sends the class name of that exception object.
