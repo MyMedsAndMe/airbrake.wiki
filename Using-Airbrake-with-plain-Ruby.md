@@ -15,7 +15,7 @@ rescue => e
   Airbrake.notify_or_ignore(
    e,
    :parameters    => params,
-   :cgi_data      => ENV
+   :cgi_data      => ENV.to_hash
   )
 end
 ```
