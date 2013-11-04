@@ -7,7 +7,7 @@ controller, you can do something like this inside actions:
 ```ruby
    # ...
    rescue => ex
-     notify_airbrake(ex)
+     env["airbrake.error_id"] = notify_airbrake(ex)
      flash[:failure] = 'Encryptions could not be rerouted, try again.'
    end
 ```
@@ -33,3 +33,5 @@ class AfterAirbrakeMiddleware
    end
 end
 ``` 
+
+Note that you have to call `Airbrake.notify` method so it sets `env["airbrake.error_id"]`, see [Informing the user when error occur](https://github.com/airbrake/airbrake/wiki/Informing-the-user-when-errors-occur)
