@@ -7,8 +7,7 @@ configure :production do
   Airbrake.configure do |config|
     config.api_key = "API-KEY"
   end
-  use Airbrake::Rack
-  enable :raise_errors
+  use Airbrake::Sinatra
 end
 
 get '/' do
