@@ -1,6 +1,8 @@
 Do you want Airbrake to report exceptions that happen inside a rake task?
 
 ```ruby
+require 'airbrake/rake_handler' # require this if you don't have rails loaded
+
 Airbrake.configure do |config|
   # ...
   config.rescue_rake_exceptions = true
