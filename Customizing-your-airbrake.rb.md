@@ -13,6 +13,14 @@ end
 config.development_environments = []
 ```
 
+You can also **Set a custom environment name**,
+the default will be taken from Rails.env
+you can overwrite this if it will be useful for your deployment.
+```ruby
+config.environment_name = "test"
+```
+
+
 ## **Ignoring Errors certain types of errors**
 
 Airbrake ignores the following exceptions by **default**
@@ -64,9 +72,5 @@ config.params_filters << "credit_card_number"
 ```
 <br/>
 
-**Set a custom environment name** the default will be taken from Rails.env, you can overwrite this if it will be useful for you!
-```ruby
-config.environment_name = "test"
-```
 **Note that, when rescuing exceptions within an ActionController method
 airbrake will reuse filters specified by #filter_parameter_logging.**
