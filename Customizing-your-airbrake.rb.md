@@ -64,5 +64,9 @@ config.params_filters << "credit_card_number"
 ```
 <br/>
 
+**Set a custom environment name** the default will be taken from Rails.env, you can overwrite this if it will be useful for you!
+```ruby
+config.environment_name = "test"
+```
 **Note that, when rescuing exceptions within an ActionController method
 airbrake will reuse filters specified by #filter_parameter_logging.**
