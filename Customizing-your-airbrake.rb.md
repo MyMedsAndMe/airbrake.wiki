@@ -6,7 +6,7 @@ Airbrake.configure do |config|
 end
 ```
 
-#### Extra options are configured by adding extra lines to the above block
+#### *Extra options are configured by adding extra lines to the above block*
 
 ### Collect Errors from your Development Environment
 ```ruby
