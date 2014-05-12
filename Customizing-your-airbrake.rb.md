@@ -1,4 +1,4 @@
-## **A Basic airbrake.rb file should look at least like the following:**
+### **A Basic airbrake.rb file should look at least like the following:**
 
 ```ruby
 Airbrake.configure do |config|
@@ -6,9 +6,9 @@ Airbrake.configure do |config|
 end
 ```
 
-### Extra options are configured by adding extra lines to the above block
+#### Extra options are configured by adding extra lines to the above block
 
-## Collect Errors from your Development Environment
+### Collect Errors from your Development Environment
 ```ruby
 config.development_environments = []
 ```
@@ -21,7 +21,7 @@ config.environment_name = "test"
 ```
 
 
-## **Ignoring Errors certain types of errors**
+### **Ignoring Errors certain types of errors**
 
 Airbrake ignores the following exceptions by **default**
 ```ruby
