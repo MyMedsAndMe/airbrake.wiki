@@ -4,15 +4,13 @@
 Airbrake.configure do |config|
   config.api_key = '********************************'
 end
-```
-
+```  
 #### *Extra options are configured by adding extra lines to the above block*
 
 ### Collect Errors from your Development Environment
 ```ruby
 config.development_environments = []
 ```
-
 **Set a custom environment name**  
 the default will be taken from Rails.env  
 you can overwrite this if it will be useful for your deployment.  
@@ -20,11 +18,10 @@ you can overwrite this if it will be useful for your deployment.
 config.environment_name = "test"
 ```
 
-
-### **Ignoring Errors certain types of errors**
-
+### **Ignoring Errors certain types of errors**  
 Airbrake ignores the following exceptions by **default**
 ```ruby
+# Ignore Defaults 
 AbstractController::ActionNotFound
 ActiveRecord::RecordNotFound
 ActionController::RoutingError
@@ -33,39 +30,49 @@ ActionController::UnknownAction
 ActionController::UnknownHttpMethod
 CGI::Session::CookieStore::TamperedWithCookie
 ```
-
-Ignore an error **In addition to The defaults**
+#### Add an error to the Ignore Defaults 
 ```ruby
   config.ignore << "ActiveRecord::IgnoreThisError"
 ```
-
-Ignore **only certain errors** (and override the defaults)
+#### Ignore only this error & forget the ignore defaults
 ```ruby
   config.ignore_only  = ["ActiveRecord::IgnoreThisError"]
 ```
-
-**Send Every Error** (and override the defaults)
+#### Send Every Error / don't ignore anything
 ```ruby
 config.ignore_only  = []
 ```
-Ignore certain **user agents** as a string
+#### Ignore user agents
 ```ruby
+# string version
 config.ignore_user_agent << 'IgnoredUserAgent'
-```
-Ignore certain **user agents** as regex
-```ruby
+
+# regex version
 config.ignore_user_agent  << /IgnoredUserAgent/
 ```
-Ignore exceptions **based on conditions**
+#### Ignore exceptions **based on conditions**
 ```ruby
 config.ignore_by_filter do |exception_data|
   true if exception_data[:error_class] == "RuntimeError"
 end
 ```
-To **replace sensitive information** sent to the Airbrake service with [FILTERED]
+#### Filter Parameters  
+sensitive values will be replaced with [FILTERED]  
 ```ruby
 config.params_filters << "credit_card_number"
 ```
-
+This will show up in the airbrake ui as:  
+```
+credit_card_number: [FILTERED]
+```
+Here are the defaults:
+```ruby
+# this example taken from the rails console of a test project
+airbrake_test »  Airbrake.configuration.params_filters
+=> [
+  [0] "password",
+  [1] "password_confirmation"
+]
+```
 **Note that, when rescuing exceptions within an ActionController method
 airbrake will reuse filters specified by #filter_parameter_logging.**
