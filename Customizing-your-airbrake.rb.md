@@ -68,7 +68,7 @@ credit_card_number: [FILTERED]
 Here are the defaults:
 ```ruby
 # this example taken from the rails console of a test project
-airbrake_test »  Airbrake.configuration.params_filters
+airbrake_test >>  Airbrake.configuration.params_filters
 => [
   [0] "password",
   [1] "password_confirmation"
