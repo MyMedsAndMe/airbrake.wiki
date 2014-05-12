@@ -13,9 +13,9 @@ end
 config.development_environments = []
 ```
 
-You can also **Set a custom environment name**,
-the default will be taken from Rails.env
-you can overwrite this if it will be useful for your deployment.
+**Set a custom environment name**  
+the default will be taken from Rails.env  
+you can overwrite this if it will be useful for your deployment.  
 ```ruby
 config.environment_name = "test"
 ```
