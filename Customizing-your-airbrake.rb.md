@@ -33,44 +33,39 @@ ActionController::UnknownAction
 ActionController::UnknownHttpMethod
 CGI::Session::CookieStore::TamperedWithCookie
 ```
-<br/>
+
 Ignore an error **In addition to The defaults**
 ```ruby
   config.ignore << "ActiveRecord::IgnoreThisError"
 ```
-<br/>
+
 Ignore **only certain errors** (and override the defaults)
 ```ruby
   config.ignore_only  = ["ActiveRecord::IgnoreThisError"]
 ```
-<br/>
+
 **Send Every Error** (and override the defaults)
 ```ruby
 config.ignore_only  = []
 ```
-<br/>
 Ignore certain **user agents** as a string
 ```ruby
 config.ignore_user_agent << 'IgnoredUserAgent'
 ```
-<br/>
 Ignore certain **user agents** as regex
 ```ruby
 config.ignore_user_agent  << /IgnoredUserAgent/
 ```
-<br/>
 Ignore exceptions **based on conditions**
 ```ruby
 config.ignore_by_filter do |exception_data|
   true if exception_data[:error_class] == "RuntimeError"
 end
 ```
-<br/>
 To **replace sensitive information** sent to the Airbrake service with [FILTERED]
 ```ruby
 config.params_filters << "credit_card_number"
 ```
-<br/>
 
 **Note that, when rescuing exceptions within an ActionController method
 airbrake will reuse filters specified by #filter_parameter_logging.**
