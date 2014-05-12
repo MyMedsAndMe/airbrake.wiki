@@ -32,11 +32,11 @@ CGI::Session::CookieStore::TamperedWithCookie
 ```
 #### Add an error to the Ignore Defaults 
 ```ruby
-  config.ignore << "ActiveRecord::IgnoreThisError"
+config.ignore << "ActiveRecord::IgnoreThisError"
 ```
 #### Ignore only this error & forget the ignore defaults
 ```ruby
-  config.ignore_only  = ["ActiveRecord::IgnoreThisError"]
+config.ignore_only  = ["ActiveRecord::IgnoreThisError"]
 ```
 #### Send Every Error / don't ignore anything
 ```ruby
