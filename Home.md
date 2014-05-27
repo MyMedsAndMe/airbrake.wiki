@@ -7,7 +7,7 @@ Here's the complete list of all guides:
 * [Upgrading from earlier versions](https://github.com/airbrake/airbrake/wiki/Upgrading-from-earlier-versions)
 * [Using Airbrake in Rack apps](https://github.com/airbrake/airbrake/wiki/Using-Airbrake-in-Rack-apps)
 * [Using Airbrake in Sinatra apps](https://github.com/airbrake/airbrake/wiki/Using-Airbrake-in-Sinatra-apps)
-* [Using Airbrake in Javascript](https://github.com/airbrake/airbrake/wiki/Javascript-support)
+* [Using Airbrake in JavaScript](https://github.com/airbrake/airbrake/wiki/Javascript-support)
 * [Using Airbrake with Rake tasks](https://github.com/airbrake/airbrake/wiki/Using-Airbrake-with-Rake)
 * [Using Airbrake with non-Rails apps using Bundler](https://github.com/airbrake/airbrake/wiki/Using-Airbrake-in-non-Rails-apps-using-Bundler)
 * [Accessing Rake tasks outside a Rails app](https://github.com/airbrake/airbrake/wiki/Accessing-Rake-tasks-outside-a-Rails-app)
