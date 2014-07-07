@@ -24,8 +24,8 @@ your code, use `Airbrake.notify_or_ignore`. Airbrake will get all the informatio
 about the error itself. As for a hash, these are the keys you should pass:
 
 * `:error_class` - Use this to group similar errors together. When Airbrake catches an exception it sends the class name of that exception object.
-* `:error_message` - This is the title of the error you see in the errors list. For exceptions it is "#{exception.class.name}: #{exception.message}"
-* `:parameters` - While there are several ways to send additional data to Airbrake, passing a Hash as :parameters as in the example above is the most common use case. When Airbrake catches an exception in a controller, the actual HTTP client request parameters are sent using this key.
+* `:error_message` - This is the title of the error you see in the errors list. For exceptions it is `"#{exception.class.name}: #{exception.message}"`
+* `:parameters` - While there are several ways to send additional data to Airbrake, passing a Hash as `:parameters` as in the example above is the most common use case. When Airbrake catches an exception in a controller, the actual HTTP client request parameters are sent using this key.
 
 Airbrake merges the hash you pass with these default options:
 ```ruby
@@ -42,7 +42,7 @@ You can override any of those parameters.
 ### Sending shell environment variables
 
 One common request we see is to send shell environment variables along with
-manual exception notification.  We recommend sending them along with CGI data (:cgi_data).
+manual exception notification.  We recommend sending them along with CGI data (`:cgi_data`).
 
-See Airbrake::Notice#initialize in `lib/airbrake/notice.rb` for
+See `Airbrake::Notice#initialize` in `lib/airbrake/notice.rb` for
 more details.
