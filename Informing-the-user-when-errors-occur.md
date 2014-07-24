@@ -20,4 +20,4 @@ automatically in a controller, Airbrake sets that value. If you're, however, cal
 `Airbrake#notify` or `Airbrake#notify_or_ignore`, please make sure you set that value. So the proper way of calling the 
 "manual" methods would be `env['airbrake.error_id'] = Airbrake.notify_or_ignore(...)`.
 
-If your a dev working in support you can retrieve the error by using the Airbrake Locate feature. `https://airbrake.io/locate/{error_id}`
+If you're a dev working in support you can retrieve the error by using the Airbrake Locate feature. `https://airbrake.io/locate/{error_id}`
