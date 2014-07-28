@@ -34,4 +34,4 @@ class AfterAirbrakeMiddleware
 end
 ``` 
 
-Note that you have to call `Airbrake.notify` method so it sets `env["airbrake.error_id"]`, see [Informing the user when error occur](https://github.com/airbrake/airbrake/wiki/Informing-the-user-when-errors-occur)
+Note that you have to call `Airbrake.notify` method so it sets `env["airbrake.error_id"]`, see [Informing the user when errors occur](https://github.com/airbrake/airbrake/wiki/Informing-the-user-when-errors-occur)
