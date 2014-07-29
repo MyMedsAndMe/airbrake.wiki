@@ -29,6 +29,8 @@ ActionController::InvalidAuthenticityToken
 ActionController::UnknownAction
 ActionController::UnknownHttpMethod
 CGI::Session::CookieStore::TamperedWithCookie
+Mongoid::Errors::DocumentNotFound
+ActionController::UnknownFormat
 ```
 #### Add an error to the Ignore Defaults 
 ```ruby
