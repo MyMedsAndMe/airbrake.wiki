@@ -1,10 +1,9 @@
 When your user experiences an error using your application, it gets sent to the
 Airbrake server. This introduces a considerable latency in the response. 
 
-Asynchronous notification sending deals with this problem. Airbrake uses 
-[girl_friday](https://github.com/mperham/girl_friday) to achieve this. (kudos to **@mperham**)
+Asynchronous notification sending deals with this problem. Airbrake uses [sucker_punch](https://github.com/brandonhilkert/sucker_punch) (recommended) or [girl_friday](https://github.com/mperham/girl_friday) to achieve this. (kudos to **@brandonhilkert** and **@mperham**)
 
-**Make sure you have girl_friday installed if you want to use the default async behavior.**
+**Make sure you have sucker_punch or girl_friday installed if you want to use the default async behavior.**
 
 It's disabled by default and you can enable it in your Airbrake
 configuration.
