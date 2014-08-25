@@ -5,10 +5,11 @@ so that you'll be notified again about any errors that reoccur after a deploymen
 Additionally, it's possible to review the errors in Airbrake that occurred before and after a deploy.
 
 When Airbrake is installed as a gem, you need to add
+
 ```ruby
 require 'airbrake/capistrano'
 ```
-to your `deploy.rb`.
+to your `deploy.rb` for Capistrano 2.x or for Capistrano 3.x to your `Capfile`
 
 If you don't use Capistrano, then you can use the following rake task from your
 deployment process to notify Airbrake:
