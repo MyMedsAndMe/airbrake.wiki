@@ -6,6 +6,8 @@ require 'airbrake/rake_handler' # require this if you don't have rails loaded
 Airbrake.configure do |config|
   # ...
   config.rescue_rake_exceptions = true
+  config.ignore_rake << "ExceptionClassThatIWantToIgnore"  # rake handler has separate set of 
+                                                           # ignored exceptions
 end
 ```
 
