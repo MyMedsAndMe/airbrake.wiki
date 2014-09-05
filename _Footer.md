@@ -1,0 +1,1 @@
+[Signup for a free Airbrake account to track your Rails errors.](http://airbrake.io/account/new/free?utm_source=github&utm_medium=footer&utm_campaign=airbrake-ruby)
