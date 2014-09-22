@@ -5,6 +5,7 @@ them even logged.
 This filter will only be applied to automatic notifications, not manual
 notifications (when #notify is called directly).
 
+#### Defaults
 Airbrake ignores the following exceptions by default:
 ```ruby
 ActiveRecord::RecordNotFound
@@ -17,6 +18,7 @@ AbstractController::ActionNotFound
 Mongoid::Errors::DocumentNotFound
 ```
 
+#### Adjust Defaults: Remove and Add Error Classes
 To remove one of these from the ignore list:
 ```ruby
 Airbrake.configure do |config|
@@ -40,6 +42,8 @@ Airbrake.configure do |config|
   config.ignore_only  = ["ActiveRecord::IgnoreThisError"] # or [] to ignore no exceptions.
 end
 ```
+
+#### Ignore By User Agents
 To ignore certain user agents, add in the #ignore_user_agent attribute as a
 string or regexp:
 ```ruby
@@ -49,6 +53,8 @@ Airbrake.configure do |config|
   config.ignore_user_agent << 'IgnoredUserAgent'
 end
 ```
+
+#### Ignore by Custom Conditions
 To ignore exceptions based on other conditions, use #ignore_by_filter:
 ```ruby
 Airbrake.configure do |config|
@@ -58,6 +64,8 @@ Airbrake.configure do |config|
   end
 end
 ```
+
+#### Filter out sensitive data from params
 To replace sensitive information sent to the Airbrake service with [FILTERED] use #params_filters:
 ```ruby
 Airbrake.configure do |config|
@@ -65,5 +73,6 @@ Airbrake.configure do |config|
   config.params_filters << "credit_card_number"
 end
 ```
+
 Note that, when rescuing exceptions within an ActionController method,
 airbrake will reuse filters specified by #filter_parameter_logging.
