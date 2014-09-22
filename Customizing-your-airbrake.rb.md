@@ -5,20 +5,21 @@ Airbrake.configure do |config|
   config.api_key = '********************************'
 end
 ```  
-#### *Extra options are configured by adding extra lines to the above block*
+***
+**Note:** Extra options are configured by adding extra lines to the above block
 
-### Collect Errors from your Development Environment
+#### Collect Errors from your Development Environment
 ```ruby
 config.development_environments = []
 ```
-**Set a custom environment name**  
+#### Set a custom environment name 
 the default will be taken from Rails.env  
 you can overwrite this if it will be useful for your deployment.  
 ```ruby
 config.environment_name = "test"
 ```
 
-### **Ignoring Errors certain types of errors**  
+#### **Ignoring Errors certain types of errors**  
 Airbrake ignores the following exceptions by **default**
 ```ruby
 # Ignore Defaults 
@@ -76,5 +77,5 @@ airbrake_test >>  Airbrake.configuration.params_filters
   [1] "password_confirmation"
 ]
 ```
-**Note that, when rescuing exceptions within an ActionController method
+**Note:** when rescuing exceptions within an ActionController method
 airbrake will reuse filters specified by #filter_parameter_logging.**
