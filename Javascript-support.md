@@ -1,5 +1,7 @@
 The Airbrake JavaScript notifier is no longer included as a part of the Airbrake gem as of [v4.0.0](https://github.com/airbrake/airbrake/releases/tag/v4.0.0).
 
+**Please Remove `<%= airbrake_javascript_notifier %>` wherever you have used it upon upgrading to any airbrake version >= v4.0.0**
+
 We recommend you integrate our standalone JavaScript notifier into your frontend code separate from this gem.
 
 **Typical notifier setup looks like:**
