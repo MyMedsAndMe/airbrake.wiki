@@ -16,7 +16,7 @@ Here's the complete list of all guides:
 * [Using Airbrake asynchronously](https://github.com/airbrake/airbrake/wiki/Using-Airbrake-asynchronously)
 * [Informing the user when errors occur](https://github.com/airbrake/airbrake/wiki/Informing-the-user-when-errors-occur)
 * [Sending current user information](https://github.com/airbrake/airbrake/wiki/Sending-current-user-information)
-* [Filtering data before it's sent to Airbrake app](https://github.com/airbrake/airbrake/wiki/Filtering-data-before-it's-sent-to-Airbrake)
+* [Filtering/Ignoring data before it's sent to Airbrake app](https://github.com/airbrake/airbrake/wiki/Filtering-or-ignoring-data-before-it's-sent-to-Airbrake)
 * [Tracking deployments with Airbrake](https://github.com/airbrake/airbrake/wiki/Tracking-deployments-with-Airbrake)
 * [Using proxies when sending data to Airbrake app](https://github.com/airbrake/airbrake/wiki/Using-proxies-for-sending-data-to-Airbrake-application)
 * [Logging with Airbrake](https://github.com/airbrake/airbrake/wiki/Logging-with-Airbrake)
