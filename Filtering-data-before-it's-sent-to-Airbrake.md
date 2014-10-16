@@ -1,1 +1,1 @@
-Moved to: Filtering or ignoring data before it's sent to Airbrake -- link
+Moved to: [Filtering or ignoring data before it's sent to Airbrake](http://github.com/airbrake/airbrake/wiki/Filtering-or-ignoring-data-before-it's-sent-to-Airbrake)
