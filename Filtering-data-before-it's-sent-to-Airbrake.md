@@ -1,0 +1,1 @@
+Moved to: Filtering or ignoring data before it's sent to Airbrake -- link
