@@ -20,7 +20,7 @@ require 'airbrake/capistrano'
 require 'airbrake/capistrano3'
 
 # deploy.rb
-after :finished, 'airbrake:deploy'
+after 'deploy:finished', 'airbrake:deploy'
 ```
 
 If you don't use Capistrano, then you can use the following rake task from your
