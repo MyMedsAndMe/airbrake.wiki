@@ -14,8 +14,8 @@ begin
 rescue => e
   Airbrake.notify_or_ignore(
    e,
-   :parameters    => params,
-   :cgi_data      => ENV.to_hash
+   parameters: params,
+   cgi_data: ENV.to_hash
   )
 end
 ```
@@ -29,13 +29,13 @@ about the error itself. As for a hash, these are the keys you should pass:
 
 Airbrake merges the hash you pass with these default options:
 ```ruby
-    {
-      :api_key       => Airbrake.api_key,
-      :error_message => 'Notification',
-      :backtrace     => caller,
-      :parameters    => {},
-      :session       => {}
-    }
+{
+  api_key:       Airbrake.api_key,
+  error_message: 'Notification',
+  backtrace:     caller,
+  parameters:    {},
+  session:       {}
+}
 ```
 You can override any of those parameters.
 
