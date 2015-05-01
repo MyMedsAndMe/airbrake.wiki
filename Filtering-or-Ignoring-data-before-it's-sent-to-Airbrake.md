@@ -27,6 +27,7 @@ Airbrake.configure do |config|
 end
 ```
 
+#### Ignore a specific error
 To ignore errors in addition to those, specify their names in your Airbrake
 configuration block.
 ```ruby
