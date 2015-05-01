@@ -35,6 +35,9 @@ Airbrake.configure do |config|
   config.ignore       << "ActiveRecord::IgnoreThisError"
 end
 ```
+Here is an example using `SignalException`
+[![asciicast](https://asciinema.org/a/19441.png)](https://asciinema.org/a/19441)
+
 To ignore *only* certain errors (and override the defaults), use the #ignore_only attribute.
 ```ruby
 Airbrake.configure do |config|
