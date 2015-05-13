@@ -37,7 +37,7 @@ Airbrake.configure do |config|
 end
 ```
 Here is an example using `SignalException`
-<script type="text/javascript" src="https://asciinema.org/a/19441.js" id="asciicast-19441" async></script>
+[![asciicast](https://asciinema.org/a/19441.png)](https://asciinema.org/a/19441)
 
 To ignore *only* certain errors (and override the defaults), use the #ignore_only attribute.
 ```ruby
