@@ -25,5 +25,6 @@ Here's the complete list of all guides:
 ## Still have questions?
 
 Please contact [Airbrake support](http://help.airbrake.io/) or open up a [new issue](https://github.com/airbrake/airbrake/issues/new) here on Github!
+[Rubydoc](http://rubydoc.info/gems/airbrake/)
 
 ![Airbrake logo](https://secure.gravatar.com/avatar/9b706b7832bea4e387a9956531c12a7f)
