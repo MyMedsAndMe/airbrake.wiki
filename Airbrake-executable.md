@@ -12,13 +12,16 @@ Commands:
 Options:
   -e, [--error=ERROR]            # Error class to raise. Default:  RuntimeError
   -m, [--message=MESSAGE]        # Error message. Default: "I've made a huge mistake"
-  -k, [--api-key=API_KEY]        # Api key of your Airbrake application.
+  -k, [--api-key=API_KEY]        # Api key of your Airbrake application
   -h, [--host=HOST]              # URL of the Airbrake API server. Default: api.airbrake.io
   -p, [--port=PORT]              # Port of the Airbrake API server. Default: 80
-  -t, [--auth-token=AUTH_TOKEN]  # The auth token used for API requests.
-  -a, [--account=ACCOUNT]        # The account used for API requests.
-  -n, [--name=NAME]              # The name of the project you're trying to create.
+  -t, [--auth-token=AUTH_TOKEN]  # The auth token used for API requests
+  -a, [--account=ACCOUNT]        # The account used for API requests
+  -n, [--name=NAME]              # The name of the project you're trying to create
   -E, [--rails-env=NAME]         # The name of the environment you're deploying to. Default: production
+  -r, [--scm-revision=REVISION]  # SCM revision for deployment info
+  -R, [--scm-repository=REPO]    # SCM repository for deployment info
+  -u, [--local-username=USER]    # The name of the user who is deploying
   -h, [--help]                   # Show this usage
 ```
 
@@ -42,6 +45,7 @@ $ airbrake create -a YOUR_ACCOUNT -t YOUR_AUTH_TOKEN -n PROJECT_NAME
 * sending new deploy notification
 ```bash
 $ airbrake deploy -k YOUR_API_KEY
+$ airbrake deploy -k YOUR_API_KEY -E development -u user-who-is-deploying
 ```
 
 Airbrake executable will also try to read necessary values from the ENV if they are not passed in. These are the values that the executable will try to read:
