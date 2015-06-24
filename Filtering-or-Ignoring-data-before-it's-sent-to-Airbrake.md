@@ -68,15 +68,3 @@ Airbrake.configure do |config|
   end
 end
 ```
-
-#### Filter out sensitive data from params
-To replace sensitive information sent to the Airbrake service with [FILTERED] use #params_filters:
-```ruby
-Airbrake.configure do |config|
-  config.api_key      = '1234567890abcdef'
-  config.params_filters << "credit_card_number"
-end
-```
-
-Note that, when rescuing exceptions within an ActionController method,
-airbrake will reuse filters specified by #filter_parameter_logging.
