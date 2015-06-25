@@ -5,7 +5,7 @@ Data which is defined in blacklist filters will be replaced with `[FILTERED]`
  - Where will filters be applied?
  
  `params`, `sessions` and `cgi_data`
- - What are the defaults set in Airbrake?
+ - What is in the default list of blacklist filters?
  
  `["password", "password_confirmation"]`
 
