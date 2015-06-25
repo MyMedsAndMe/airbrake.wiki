@@ -2,7 +2,7 @@ To replace sensitive information sent to the Airbrake service with [FILTERED] us
 
 #####Blacklist filters
 Data which is defined in blacklist filters will be replaced with `[FILTERED]`
- - Applies to?
+ - Where will filters be applied?
  
  `params`, `sessions` and `cgi_data`
  - What are the defaults set in Airbrake?
