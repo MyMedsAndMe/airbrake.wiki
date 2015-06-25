@@ -3,31 +3,29 @@ To replace sensitive information sent to the Airbrake service with [FILTERED] us
 #### Blacklist filters
 Data which is defined in blacklist filters will be replaced with `[FILTERED]`
 ###### Where will filters be applied?
- 
- `params`, `sessions` and `cgi_data`
+`params`, `sessions` and `cgi_data`
+
 ###### What is in the default list of blacklist filters?
- 
- `["password", "password_confirmation"]`
+`["password", "password_confirmation"]`
 
 ###### How to override or add to the default filter list? 
-     
-     (In your `airbrake.rb` file)
+(In your `airbrake.rb` file)
 
-     - Ignore default list and don't filter anything
+- Ignore default list and don't filter anything
      
-     `config.params_filters = []`
+`config.params_filters = []`
 
-     - Only filter "credit_card" and ignore default list
+- Only filter "credit_card" and ignore default list
      
-     `config.params_filters = ["credit_card"]`
+`config.params_filters = ["credit_card"]`
 
-     - Filter "credit_card" and other params from default list
+- Filter "credit_card" and other params from default list
      
-     `config.params_filters << "credit_card"`
+`config.params_filters << "credit_card"`
  
-     - Use strings, symbols or regular expressions
+- Use strings, symbols or regular expressions
      
-     `config.params_filters << [:foo, /bar/, "credit_card"]`
+`config.params_filters << [:foo, /bar/, "credit_card"]`
 
 
 
