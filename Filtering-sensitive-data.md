@@ -1,11 +1,11 @@
-To replace sensitive information sent to the Airbrake service with [FILTERED] use one of this approaches:
+To replace sensitive information sent to the Airbrake service with [FILTERED] use one of these approaches:
 
 #####Blacklist filters
 Data which is defined in blacklist filters will be replaced with `[FILTERED]`
  - Applies to?
  
  `params`, `sessions` and `cgi_data`
- - Which are default?
+ - What are the defaults set in Airbrake?
  
  `["password", "password_confirmation"]`
 
