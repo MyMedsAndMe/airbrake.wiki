@@ -12,7 +12,7 @@ Data which is defined in blacklist filters will be replaced with `[FILTERED]`
 
 These are in the `config.params_filters` array in your Airbrake initialization file (`airbrake.rb`).
 <hr/>
-##### How to override or add to the default filter list? 
+##### Adding/Modifying the default filter list 
 (In your `airbrake.rb` file)
 
 ###### Ignore default list and don't filter anything
@@ -31,7 +31,7 @@ These are in the `config.params_filters` array in your Airbrake initialization f
      
 `config.params_filters << "credit_card"`
  
-
+<hr/>
 
 ### Whitelist filters
 All data which is not defined in whitelist filters will be replaced with `[FILTERED]`
