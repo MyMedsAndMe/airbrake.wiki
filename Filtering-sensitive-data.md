@@ -9,7 +9,7 @@ Data which is defined in blacklist filters will be replaced with `[FILTERED]`
  
  `["password", "password_confirmation"]`
 
- - How to use them? 
+ - How to override or add to the default filter list? 
      
      (In your `airbrake.rb` file)
 
