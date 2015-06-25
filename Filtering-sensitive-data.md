@@ -1,15 +1,15 @@
 To replace sensitive information sent to the Airbrake service with [FILTERED] use one of these approaches:
 
-#####Blacklist filters
+#### Blacklist filters
 Data which is defined in blacklist filters will be replaced with `[FILTERED]`
- - Where will filters be applied?
+###### Where will filters be applied?
  
  `params`, `sessions` and `cgi_data`
- - What is in the default list of blacklist filters?
+###### What is in the default list of blacklist filters?
  
  `["password", "password_confirmation"]`
 
- - How to override or add to the default filter list? 
+###### How to override or add to the default filter list? 
      
      (In your `airbrake.rb` file)
 
