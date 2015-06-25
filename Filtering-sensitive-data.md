@@ -15,22 +15,21 @@ These are in the `config.params_filters` array in your Airbrake initialization f
 ##### Adding/Modifying the default filter list 
 (In your `airbrake.rb` file)
 
-###### Ignore default list and don't filter anything
-     
-`config.params_filters = []`
-
 ###### Use strings, symbols or regular expressions
      
 `config.params_filters << [:foo, /bar/, "credit_card"]`
+
+###### Filter "credit_card" and other params from default list
+     
+`config.params_filters << "credit_card"`
 
 ###### Only filter "credit_card" and ignore default list
      
 `config.params_filters = ["credit_card"]`
 
-###### Filter "credit_card" and other params from default list
+###### Ignore default list and don't filter anything
      
-`config.params_filters << "credit_card"`
- 
+`config.params_filters = []` 
 <hr/>
 
 ### Whitelist filters
