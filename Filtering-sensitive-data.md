@@ -5,7 +5,7 @@ Data which is defined in blacklist filters will be replaced with `[FILTERED]`
 <hr/>
 ##### Where will filters be applied?
 
-`params`, `sessions` and `cgi_data`  
+Once set blacklist filters will filter matching keys in `params`, `sessions` and `cgi_data`.
 <hr/>  
 ##### What is in the default list of blacklist filters?
 `["password", "password_confirmation"]`  
@@ -34,31 +34,31 @@ These are in the `config.params_filters` array in your Airbrake initialization f
 
 ### Whitelist filters
 All data which is not defined in whitelist filters will be replaced with `[FILTERED]`
- - Applies to?
+<hr/>
+##### Where will filters be applied?
  
- `params`, `sessions` and `cgi_data`
- - Which are default?
- 
- `[]`
+Once set whitelist filters will be applied to `params`, `sessions` and `cgi_data`.
+<hr/>
+##### Which are default?
 
- By default, all params are whitelisted
- 
+By default, all params are whitelisted `[]`
 
- - How to use them?
+<hr/>
+##### Using whitelist filters
  
-     (In your `airbrake.rb` file)
+(In your `airbrake.rb` file)
 
-     - Filter everything except "username"
+###### Filter everything except "username"
      
-     `config.params_whitelist_filters = ["username"]`
+`config.params_whitelist_filters = ["username"]`
 
-     - Filter everything except "good_to_go"
+###### Filter everything except "good_to_go"
      
-     `config.params_whitelist_filters << "good_to_go"`
+`config.params_whitelist_filters << "good_to_go"`
  
-     - Use strings, symbols or regular expressions
+###### Use strings, symbols or regular expressions
      
-     `config.params_whitelist_filters << [:foo, /bar/, "visible"]`
+`config.params_whitelist_filters << [:foo, /bar/, "visible"]`
 
 
 
