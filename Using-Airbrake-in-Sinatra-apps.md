@@ -14,3 +14,5 @@ get '/' do
   raise "Sinatra has left the building"
 end
 ```
+
+NOTE: To get this working in development, you'll need to add `config.development_environments = []` inside the `Airbrake.configure` block.
