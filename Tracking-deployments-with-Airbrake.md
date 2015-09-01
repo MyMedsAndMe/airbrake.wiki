@@ -32,3 +32,19 @@ You can also use [Airbrake executable](https://github.com/airbrake/airbrake/wiki
 ```bash
 $ airbrake deploy -k YOUR_API_KEY
 ```
+
+#### Curl a deploy
+If you would like to track a deploy via curl you can do so:
+Full details are in https://airbrake.io/docs/#deploys-v4
+
+```sh
+curl -X POST -H "Content-Type: application/json" -d '{"environment":"production","username":"john","repository":"https://github.com/airbrake/airbrake","revision":"38748467ea579e7ae64f7815452307c9d05e05c5","version":"v2.0"}' "https://airbrake.io/api/v4/projects/PROJECT_ID/deploys?key=PROJECT_KEY"
+```
+
+| Key	| Example |
+---|---
+environment     | production
+username	| john
+repository	| https://github.com/airbrake/airbrake
+revision	| 38748467ea579e7ae64f7815452307c9d05e05c5
+version	| v2.0
