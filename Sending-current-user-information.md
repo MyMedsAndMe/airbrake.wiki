@@ -2,7 +2,7 @@ Airbrake provides information about the current logged in user, so you
 can easily determine the user who experienced the error in your app.
 
 It uses `current_user` and `current_member` to identify the
-authenticated user, where `current_user` takes precendence.
+authenticated user, where `current_user` takes precedence.
 
 If you use different naming, please add the following lines to your
 controller:
