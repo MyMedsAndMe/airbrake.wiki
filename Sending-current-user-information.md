@@ -7,8 +7,11 @@ authenticated user, where `current_user` takes precendence.
 If you use different naming, please add the following lines to your
 controller:
 ```ruby
+# make current_duck available as current_user
 alias_method :current_user, :current_duck
-helper_method :current_duck
+
+# expose the current_user method to the view as a helper
+helper_method :current_user
 ```
 Voila! You'll get information about a duck that experienced a crash of
 your app.
