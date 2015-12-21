@@ -1,3 +1,5 @@
+**DEPRECATION WARNING: The information presented on this page is related to _Airbrake v4_ only. If you seek for information for _Airbrake v5_, please refer to our [README](https://github.com/airbrake/airbrake/blob/master/README.md)!**
+
 The airbrake gem is capable of telling the user information about the error that just happened
 via the user_information option. They can give this error number in bug reports, for example.
 By default, if your 500.html contains the text
