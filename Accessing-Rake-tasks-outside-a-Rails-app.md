@@ -1,3 +1,5 @@
+**DEPRECATION WARNING: The information presented on this page is related to _Airbrake v4_ only. If you seek for information for _Airbrake v5_, please refer to our [README](https://github.com/airbrake/airbrake/blob/master/README.md)!**
+
 Any rails app that uses Airbrake will have certain Rake tasks loaded and usable. If you want to access these rake tasks in a non-Rails app (to get deploy notifications using the standard capistrano recipes, for example) you'll have to add them manually.
 
 Here's a code sample with extra comments:
