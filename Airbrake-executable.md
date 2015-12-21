@@ -1,3 +1,5 @@
+**DEPRECATION WARNING: The information presented on this page is related to _Airbrake v4_ only. If you seek for information for _Airbrake v5_, please refer to our [README](https://github.com/airbrake/airbrake/blob/master/README.md)!**
+
 Airbrake comes packed in with the executable. You can use it to send notifications to Airbrake app from command line!
 
 ```bash
