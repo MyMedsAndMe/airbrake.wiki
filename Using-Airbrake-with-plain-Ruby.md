@@ -1,3 +1,5 @@
+**DEPRECATION WARNING: The information presented on this page is related to _Airbrake v4_ only. If you seek for information for _Airbrake v5_, please refer to our [README](https://github.com/airbrake/airbrake/blob/master/README.md)!**
+
 You can also pass a hash to `Airbrake.notify_or_ignore` method and store whatever you want,
 not just an exception. And you can also use it anywhere, not just in
 controllers:
