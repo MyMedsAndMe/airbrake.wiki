@@ -1,3 +1,5 @@
+**DEPRECATION WARNING: The information presented on this page is related to _Airbrake v4_ only. If you seek for information for _Airbrake v5_, please refer to our [README](https://github.com/airbrake/airbrake/blob/master/README.md)!**
+
 In order to use airbrake in a non-Rails rack app, just load
 airbrake, configure your API key, and use the Airbrake::Rack
 middleware:
