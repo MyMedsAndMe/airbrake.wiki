@@ -1,3 +1,5 @@
+**DEPRECATION WARNING: The information presented on this page is related to _Airbrake v4_ only. If you seek for information for _Airbrake v5_, please refer to our [README](https://github.com/airbrake/airbrake/blob/master/README.md)!**
+
 Paying Airbrake plans support the ability to track deployments of your application in Airbrake.
 By notifying Airbrake of your application deployments, all errors are resolved when a deploy occurs,
 so that you'll be notified again about any errors that reoccur after a deployment.
